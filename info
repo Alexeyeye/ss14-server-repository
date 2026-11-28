@@ -7,11 +7,11 @@
   "build": {
     "engine_version": "277.2.0",
     "fork_id": "main",
-    "version": "20261125151545",
-    "download_url": "https://cdn-ru.imperialconnect.space/fork/main/version/20261125151545/file/SS14.Client.zip",
-    "manifest_url": "https://cdn-ru.imperialconnect.space/fork/main/version/20261125151545/manifest",
-    "manifest_download_url": "https://cdn-ru.imperialconnect.space/fork/main/version/20261125151545/download",
-    "hash": "AD72A0C46107F8766FD2F38BFB44C7F8E89B6629E00F99F114A66FE5263D20D2",
+    "version": "20261128125044",
+    "download_url": "https://cdn-ru.imperialconnect.space/fork/main/version/20261128125044/file/SS14.Client.zip",
+    "manifest_url": "https://cdn-ru.imperialconnect.space/fork/main/version/20261128125044/manifest",
+    "manifest_download_url": "https://cdn-ru.imperialconnect.space/fork/main/version/20261128125044/download",
+    "hash": "58F14D08E93335B21F0E041A8CD3E5C5EF7C95C3DCE2B9736E07573518E20230",
     "manifest_hash": "E250D865C611CF93A46BE7FB843AB4BF0571B0CBDA2376E9E475653276525815",
     "acz": false
   },
