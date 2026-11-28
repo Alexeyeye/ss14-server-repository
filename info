@@ -6,8 +6,8 @@
   },
   "build": {
     "engine_version": "277.2.0",
-    "fork_id": "custom",
-    "version": "v3",
+    "fork_id": "imperial",
+    "version": "v4",
     "download_url": "https://github.com/Alexeyeye/ss14-server-repository/releases/download/v1/SS14.Client.zip",
     "hash": "BE74D44EF1B91D08227C79364471AB6A6A4983CE7AAC28393A6DEFA76639DDE6",
     "acz": false
