@@ -1,5 +1,5 @@
 {
-  "connect_address": "udp://xulnt-34-12-253-216.run.pinggy-free.link:45643",
+  "connect_address": "udp://stallion-watering.tun.ply.gg:20163",
   "auth": {
     "mode": "Optional",
     "public_key": ""
