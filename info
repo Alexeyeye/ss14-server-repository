@@ -1,5 +1,5 @@
 {
-  "connect_address": "udp://stallion-scouring.tun.ply.gg:18525",
+  "connect_address": "udp://stallion-evangelical.tun.ply.gg:18288",
   "auth": {
     "mode": "Optional",
     "public_key": ""
