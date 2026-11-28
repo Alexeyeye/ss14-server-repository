@@ -7,9 +7,9 @@
   "build": {
     "engine_version": "277.2.0",
     "fork_id": "main",
-    "version": "v10",
+    "version": "v11",
     "download_url": "https://github.com/Alexeyeye/ss14-server-repository/releases/download/v1/Content.Client.zip",
-    "hash": "CBC771730C739DE117F7F02BBC8BFF33A8C41B3D74045AEC71BB671EF4BBCC62",
+    "hash": "9272918D2F3F89B6480C6514DA6A87FECC62CF2F892783212D7D9F844BF820E8",
     "acz": false
   },
   "desc": "Imperial Space Colab Server"
