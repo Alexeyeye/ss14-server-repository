@@ -12,7 +12,7 @@
     "manifest_url": "https://github.com/Alexeyeye/ss14-server-repository/releases/download/v1/manifest.txt",
     "manifest_download_url": "https://github.com/Alexeyeye/ss14-server-repository/releases/download/v1/Content.Client.zip",
     "manifest_hash": "B3E4A1E062E36E382CF4B23FD4E02659A943E3FE28E4135F637E5C97CE4E61E4",
-    "acz": false
+    "acz": true
   },
   "desc": "Imperial Space Colab Server"
 }
