@@ -1,0 +1,8 @@
+{
+  "name": "Imperial Space Colab Server",
+  "players": 0,
+  "soft_max_players": 5,
+  "run_level": 1,
+  "round_start_time": "2026-11-28T07:00:00Z",
+  "tags": []
+}
