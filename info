@@ -1,5 +1,5 @@
 {
-  "connect_address": "udp://fortunnels.ru:10000",
+  "connect_address": "udp://fortunnels.ru:22000",
   "auth": {
     "mode": "Optional",
     "public_key": ""
