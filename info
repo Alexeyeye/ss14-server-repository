@@ -1,7 +1,7 @@
 {
   "connect_address": "udp://fortunnels.ru:22000",
   "auth": {
-    "mode": "Optional",
+    "mode": "Required",
     "public_key": ""
   },
   "build": {
@@ -12,5 +12,5 @@
     "hash": "1F6A85F658E8121B7FAE6E86FDD649B99683FB1FD30C0E5A54303BBCF768CCDC",
     "acz": false
   },
-  "desc": "Imperial Space Colab Server"
+  "desc": "Imperial Space Public Colab Server"
 }
